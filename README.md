@@ -288,12 +288,12 @@ CMP 40HX, 50HX, 70HX and 90HX ship with a hardware throttle that keeps their has
 
 | Command | What it does |
 |---|---|
-| `sudo forge --cmp-unlock-v2` | unlock every CMP card of the rig in one boot, reboot with 10-second cancel window |
+| `sudo forge --cmp-unlock-v2` | unlock every CMP 50HX / 70HX / 90HX of the rig in one boot, reboot with 10-second cancel window |
 | `sudo forge --cmp-unlock-v2 --no-reboot` | install only, you reboot the rig yourself |
 | `sudo forge --cmp-unlock-v2-verify` | show what the one-boot unlock has installed |
 | `sudo forge --cmp-unlock-v2-rollback` | remove the one-boot unlock, reboot |
 
-The driver-module route is still there: forge can install a hardware-unlock helper directly on the rig — one command, one reboot, the card then runs at full speed. The helper is embedded in the miner binary; no external download, no manual steps.
+The driver-module route is still there (and is the one for the CMP 40HX): forge can install a hardware-unlock helper directly on the rig — one command, one reboot, the card then runs at full speed. The helper is embedded in the miner binary; no external download, no manual steps.
 
 Builds from source for whatever kernel the rig is actually running — no exact kernel version required (NVIDIA driver 610.43.03 is still required), tested clean across 10 different kernel versions. Only the detected CMP cards are touched; every other GPU on a mixed rig runs untouched. CMP 30HX is detected but never attempted — it's a permanent hardware limitation on that chip, not a bug or an oversight.
 
