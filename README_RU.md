@@ -8,7 +8,7 @@
 <p align="center"><b>Быстрый нативный GPU-майнер для NVIDIA и AMD — Pearl (PRL), QubitCoin (QTC), KawPow (Ravencoin, Quai, Neurai), Cryptix (CYTX), BTX (btx.dev), Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX) и NEB</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.3"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.4"></a>
   <a href="#загрузка"><img src="assets/badge_platform.svg" alt="platform: Windows | Linux | HiveOS | Docker"></a>
   <a href="#поддерживаемые-карты"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -65,13 +65,13 @@ ForgeMiner — высокопроизводительный, полностью 
 
 ### Windows
 1. Скачайте и распакуйте Windows-релиз.
-2. Откройте `.bat` под свою монету/пул/регион и впишите кошелёк и воркер. На каждую монету — своя папка, всего 158 готовых запускаторов (`-SSL` = шифрованное соединение):
-   - `Pearl (PRL)\` — 29: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool
+2. Откройте `.bat` под свою монету/пул/регион и впишите кошелёк и воркер. На каждую монету — своя папка, всего 175 готовых запускаторов (`-SSL` = шифрованное соединение):
+   - `Pearl (PRL)\` — 39: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash
    - `Ravencoin (RVN)\` — 17 · `Quai (QUAI)\` — 14 · `Neurai (XNA)\` — 4
    - `Conflux (CFX)\` — 10 · `Xelis (XEL)\` — 11
    - `Quantus (QTC)\` — 11 · `QubitCoin (QTC)\` — 6 · `NOID (Parano1d)\` — 5 · `Zano (ZANO)\` — 4 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
    - `Proxima (PROX)\` — 19: InnovLab, K1Pool, HimPool, Suprnova, ProximaMine, CryoPool, LuckyPool
-   - `NEB\` — 22: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash
+   - `NEB\` — 29: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine
 3. Двойной клик — запуск. Для встроенного разгона — «Запуск от имени администратора». Для карт AMD — те же `.bat`.
 
 ### Linux
@@ -150,14 +150,14 @@ FORGE_AMD=1                 # только карты AMD (FORGE_AMD=0: толь
 | Cryptix (CYTX) | `cryptix` | BaikalMine · CryptixNetwork | 2% |
 | BTX (btx.dev) | `btx` | btx-pool.com | 2% |
 | Conflux (CFX) | `cfx` | HeroMiners · Kryptex | 1.5% |
-| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool | 1% |
+| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash | 1% |
 | Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool | 1% |
 | NOID (Parano1d) | `noid` | InnovLab · LuckyPool · Suprnova | 1% |
 | Compute Substrate (CSD) | `csd` | LuckyPool | 1% |
 | QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool | 1% |
 | Xelis (XEL) | `xelis` | Kryptex · HeroMiners · K1Pool | 1% |
 | Proxima (PROX) | `prox` | InnovLab · K1Pool · HimPool · Suprnova · ProximaMine · CryoPool · LuckyPool | 1% |
-| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash | 1% |
+| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash · HeroMiners · BaikalMine | 1% |
 | Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool | 0.7% |
 | Quai (QUAI) | `kawpow` `--coin quai` | HeroMiners · Kryptex · K1Pool | 0.7% |
 | Neurai (XNA) | `kawpow` `--coin xna` | 2Miners · Vipor | 0.7% |
@@ -222,7 +222,7 @@ K1Pool на всех своих монетах пускает по аккаун�
 | `--log` | `FORGE_LOG` | Сохранять вывод в файл (вместе с таблицами, без цветовых кодов). По умолчанию выключено, пишет в конец. |
 | `--v1-tui` | — | Запуститься в классическом прокручивающемся виде вместо закреплённой панели. Клавиша `L` переключает в любой момент. |
 | `--cmp-driver` | — | Linux: скачать, проверить и поставить NVIDIA 610.43.03 — драйвер, под который собран разлок CMP (HiveOS: через его собственное обновление драйвера), затем перезагрузка. |
-| `--cmp-unlock-v2` | — | Linux: разлочить все CMP 50HX / 70HX / 90HX рига за одну загрузку на уже стоящем драйвере (см. [ниже](#аппаратный-разлок-cmp-linux)). |
+| `--cmp-unlock-v2` | — | Linux: разлочить все CMP 40HX / 50HX / 70HX / 90HX рига за одну загрузку на уже стоящем драйвере (см. [ниже](#аппаратный-разлок-cmp-linux)). |
 | `--cmp-install` | — | Linux: поставить аппаратный разлок для CMP 40HX / 50HX / 70HX / 90HX (см. [ниже](#аппаратный-разлок-cmp-linux)). |
 | `--cmp-verify` | — | Linux: показать живой статус разлока по CMP-картам. |
 | `--cmp-rollback` | — | Linux: откатить разлок, вернуть прежний драйвер. |
@@ -284,16 +284,16 @@ K1Pool на всех своих монетах пускает по аккаун�
 
 CMP 40HX, 50HX, 70HX и 90HX с завода задушены аппаратно — стоковый хешрейт составляет лишь малую долю того, на что способен чип.
 
-**Новое в 2.1.3: `sudo forge --cmp-unlock-v2`** разлочивает все CMP 50HX, 70HX и 90HX рига за одну загрузку. Работает на обычном драйвере NVIDIA, который уже стоит на риге: ставить специальный драйвер не нужно, остальные карты рига работают как прежде. Запускается один раз из консоли рига (если оставить в полётнике, просто напишет подсказку и будет майнить как обычно). Риг должен грузиться в режиме UEFI, Secure Boot выключен. Первый запуск скачивает около 80 МБ файлов NVIDIA (проверяет и сохраняет), поэтому ригу нужен интернет.
+**`sudo forge --cmp-unlock-v2`** (новое в 2.1.3; CMP 40HX — с 2.1.4) разлочивает все CMP 40HX, 50HX, 70HX и 90HX рига за одну загрузку. Работает на обычном драйвере NVIDIA, который уже стоит на риге: ставить специальный драйвер не нужно, остальные карты рига работают как прежде. Запускается один раз из консоли рига (если оставить в полётнике, просто напишет подсказку и будет майнить как обычно). Риг должен грузиться в режиме UEFI, Secure Boot выключен. Первый запуск скачивает около 80 МБ файлов NVIDIA (проверяет и сохраняет), поэтому ригу нужен интернет.
 
 | Команда | Что делает |
 |---|---|
-| `sudo forge --cmp-unlock-v2` | разлочить все CMP 50HX / 70HX / 90HX рига за одну загрузку, ребут (10 сек на отмену) |
+| `sudo forge --cmp-unlock-v2` | разлочить все CMP 40HX / 50HX / 70HX / 90HX рига за одну загрузку, ребут (10 сек на отмену) |
 | `sudo forge --cmp-unlock-v2 --no-reboot` | только установка, ребут делаете сами |
 | `sudo forge --cmp-unlock-v2-verify` | показать, что установил разлок за одну загрузку |
 | `sudo forge --cmp-unlock-v2-rollback` | убрать разлок за одну загрузку, ребут |
 
-Путь через модуль драйвера остаётся (для CMP 40HX — только он): форж умеет поставить хелпер разлока прямо на риге — одна команда, одна перезагрузка, карта работает на полной скорости. Хелпер встроен в бинарь; ничего внешнего скачивать не нужно.
+Путь через модуль драйвера остаётся: форж умеет поставить хелпер разлока прямо на риге — одна команда, одна перезагрузка, карта работает на полной скорости. Хелпер встроен в бинарь; ничего внешнего скачивать не нужно.
 
 Собирается из исходников под то ядро, что реально стоит на риге — точное совпадение ядра больше не нужно (драйвер NVIDIA 610.43.03 по-прежнему обязателен), протестировано без единого сбоя на 10 разных версиях ядра. Затрагивает только обнаруженные CMP-карты; остальные GPU в смешанном риге работают без изменений. CMP 30HX обнаруживается, но никогда не трогается — это постоянное аппаратное ограничение этого чипа, не баг и не недоработка.
 

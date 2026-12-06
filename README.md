@@ -8,7 +8,7 @@
 <p align="center"><b>A fast, native NVIDIA and AMD GPU miner — Pearl (PRL), QubitCoin (QTC), KawPow (Ravencoin, Quai, Neurai), Cryptix (CYTX), BTX (btx.dev), Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX) and NEB</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.3"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.4"></a>
   <a href="#download"><img src="assets/badge_platform.svg" alt="platform: Windows | Linux | HiveOS | Docker"></a>
   <a href="#supported-gpus"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -65,13 +65,13 @@ Grab the latest build from the [**Releases**](https://github.com/0xHashRaptor/Fo
 
 ### Windows
 1. Download and unpack the Windows release.
-2. Open the `.bat` for your coin/pool/region and set your wallet and worker. There is one folder per coin, 158 ready-made launchers in all (`-SSL` = encrypted connection):
-   - `Pearl (PRL)\` — 29: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool
+2. Open the `.bat` for your coin/pool/region and set your wallet and worker. There is one folder per coin, 175 ready-made launchers in all (`-SSL` = encrypted connection):
+   - `Pearl (PRL)\` — 39: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash
    - `Ravencoin (RVN)\` — 17 · `Quai (QUAI)\` — 14 · `Neurai (XNA)\` — 4
    - `Conflux (CFX)\` — 10 · `Xelis (XEL)\` — 11
    - `Quantus (QTC)\` — 11 · `QubitCoin (QTC)\` — 6 · `NOID (Parano1d)\` — 5 · `Zano (ZANO)\` — 4 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
    - `Proxima (PROX)\` — 19: InnovLab, K1Pool, HimPool, Suprnova, ProximaMine, CryoPool, LuckyPool
-   - `NEB\` — 22: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash
+   - `NEB\` — 29: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine
 3. Double-click to start. Run as Administrator to apply the built-in overclock. AMD cards use the same `.bat` files.
 
 ### Linux
@@ -150,14 +150,14 @@ Ready-made flight sheets: **[forgeminer.org/#flightsheets](https://forgeminer.or
 | Cryptix (CYTX) | `cryptix` | BaikalMine · CryptixNetwork | 2% |
 | BTX (btx.dev) | `btx` | btx-pool.com | 2% |
 | Conflux (CFX) | `cfx` | HeroMiners · Kryptex | 1.5% |
-| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool | 1% |
+| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash | 1% |
 | Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool | 1% |
 | NOID (Parano1d) | `noid` | InnovLab · LuckyPool · Suprnova | 1% |
 | Compute Substrate (CSD) | `csd` | LuckyPool | 1% |
 | QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool | 1% |
 | Xelis (XEL) | `xelis` | Kryptex · HeroMiners · K1Pool | 1% |
 | Proxima (PROX) | `prox` | InnovLab · K1Pool · HimPool · Suprnova · ProximaMine · CryoPool · LuckyPool | 1% |
-| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash | 1% |
+| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash · HeroMiners · BaikalMine | 1% |
 | Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool | 0.7% |
 | Quai (QUAI) | `kawpow` `--coin quai` | HeroMiners · Kryptex · K1Pool | 0.7% |
 | Neurai (XNA) | `kawpow` `--coin xna` | 2Miners · Vipor | 0.7% |
@@ -222,7 +222,7 @@ Most command-line flags have a `FORGE_*` environment-variable twin — handy for
 | `--log` | `FORGE_LOG` | Also write the scrolling output to a file (tables included, colours stripped). Off by default; appends. |
 | `--v1-tui` | — | Start in the classic scrolling view instead of the pinned dashboard. `L` switches between them at any time. |
 | `--cmp-driver` | — | Linux: download, check and install NVIDIA 610.43.03, the driver the CMP unlock is built against (HiveOS: through its own driver update), then reboot. |
-| `--cmp-unlock-v2` | — | Linux: unlock every CMP 50HX / 70HX / 90HX of the rig in one boot, on the driver the rig already has (see [below](#cmp-hardware-unlock-linux)). |
+| `--cmp-unlock-v2` | — | Linux: unlock every CMP 40HX / 50HX / 70HX / 90HX of the rig in one boot, on the driver the rig already has (see [below](#cmp-hardware-unlock-linux)). |
 | `--cmp-install` | — | Linux: install hardware unlock for CMP 40HX / 50HX / 70HX / 90HX (see [below](#cmp-hardware-unlock-linux)). |
 | `--cmp-verify` | — | Linux: print live unlock status per CMP card. |
 | `--cmp-rollback` | — | Linux: undo the unlock, restore the previous driver. |
@@ -284,16 +284,16 @@ On HiveOS set `FORGE_API=127.0.0.1:7777` in *Extra config*.
 
 CMP 40HX, 50HX, 70HX and 90HX ship with a hardware throttle that keeps their hashrate at a small fraction of what the chip can actually do.
 
-**New in 2.1.3: `sudo forge --cmp-unlock-v2`** unlocks every CMP 50HX, 70HX and 90HX on the rig in one boot. It works on the regular NVIDIA driver the rig already has: no special driver to install, and the other cards of the rig keep working as before. Run it once from the rig's console (left in a flight sheet, it only prints a hint and mines as usual). The rig must boot in UEFI mode with Secure Boot off. The first run downloads about 80 MB of NVIDIA's own files (checked, then kept), so the rig needs internet for it.
+**`sudo forge --cmp-unlock-v2`** (new in 2.1.3; the CMP 40HX since 2.1.4) unlocks every CMP 40HX, 50HX, 70HX and 90HX on the rig in one boot. It works on the regular NVIDIA driver the rig already has: no special driver to install, and the other cards of the rig keep working as before. Run it once from the rig's console (left in a flight sheet, it only prints a hint and mines as usual). The rig must boot in UEFI mode with Secure Boot off. The first run downloads about 80 MB of NVIDIA's own files (checked, then kept), so the rig needs internet for it.
 
 | Command | What it does |
 |---|---|
-| `sudo forge --cmp-unlock-v2` | unlock every CMP 50HX / 70HX / 90HX of the rig in one boot, reboot with 10-second cancel window |
+| `sudo forge --cmp-unlock-v2` | unlock every CMP 40HX / 50HX / 70HX / 90HX of the rig in one boot, reboot with 10-second cancel window |
 | `sudo forge --cmp-unlock-v2 --no-reboot` | install only, you reboot the rig yourself |
 | `sudo forge --cmp-unlock-v2-verify` | show what the one-boot unlock has installed |
 | `sudo forge --cmp-unlock-v2-rollback` | remove the one-boot unlock, reboot |
 
-The driver-module route is still there (and is the one for the CMP 40HX): forge can install a hardware-unlock helper directly on the rig — one command, one reboot, the card then runs at full speed. The helper is embedded in the miner binary; no external download, no manual steps.
+The driver-module route is still there: forge can install a hardware-unlock helper directly on the rig — one command, one reboot, the card then runs at full speed. The helper is embedded in the miner binary; no external download, no manual steps.
 
 Builds from source for whatever kernel the rig is actually running — no exact kernel version required (NVIDIA driver 610.43.03 is still required), tested clean across 10 different kernel versions. Only the detected CMP cards are touched; every other GPU on a mixed rig runs untouched. CMP 30HX is detected but never attempted — it's a permanent hardware limitation on that chip, not a bug or an oversight.
 
