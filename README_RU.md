@@ -8,7 +8,7 @@
 <p align="center"><b>Быстрый нативный GPU-майнер для NVIDIA и AMD — Pearl (PRL), QubitCoin (QTC), KawPow (Ravencoin, Quai, Neurai), Cryptix (CYTX), BTX (btx.dev), Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX) и NEB</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.4"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.1.5"></a>
   <a href="#загрузка"><img src="assets/badge_platform.svg" alt="platform: Windows | Linux | HiveOS | Docker"></a>
   <a href="#поддерживаемые-карты"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -65,13 +65,13 @@ ForgeMiner — высокопроизводительный, полностью 
 
 ### Windows
 1. Скачайте и распакуйте Windows-релиз.
-2. Откройте `.bat` под свою монету/пул/регион и впишите кошелёк и воркер. На каждую монету — своя папка, всего 175 готовых запускаторов (`-SSL` = шифрованное соединение):
-   - `Pearl (PRL)\` — 39: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash
-   - `Ravencoin (RVN)\` — 17 · `Quai (QUAI)\` — 14 · `Neurai (XNA)\` — 4
+2. Откройте `.bat` под свою монету/пул/регион и впишите кошелёк и воркер. На каждую монету — своя папка, всего 190 готовых запускаторов (`-SSL` = шифрованное соединение):
+   - `Pearl (PRL)\` — 40: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash, AethelBlock
+   - `Ravencoin (RVN)\` — 18 · `Quai (QUAI)\` — 14 · `Neurai (XNA)\` — 5
    - `Conflux (CFX)\` — 10 · `Xelis (XEL)\` — 11
-   - `Quantus (QTC)\` — 11 · `QubitCoin (QTC)\` — 6 · `NOID (Parano1d)\` — 5 · `Zano (ZANO)\` — 4 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
+   - `Quantus (QTC)\` — 12 · `QubitCoin (QTC)\` — 12 · `NOID (Parano1d)\` — 7 · `Zano (ZANO)\` — 5 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
    - `Proxima (PROX)\` — 19: InnovLab, K1Pool, HimPool, Suprnova, ProximaMine, CryoPool, LuckyPool
-   - `NEB\` — 29: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine
+   - `NEB\` — 31: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine, HimPool
 3. Двойной клик — запуск. Для встроенного разгона — «Запуск от имени администратора». Для карт AMD — те же `.bat`.
 
 ### Linux
@@ -135,6 +135,8 @@ FORGE_AMD=1                 # только карты AMD (FORGE_AMD=0: толь
 --proxy socks5://host:port  # все соединения с пулами через прокси
 --cmp-install               # разлочить CMP 40HX/50HX/70HX/90HX на риге (безопасно оставлять навсегда)
 --temp-limit 80 --temp-resume 70   # пауза карты при перегреве, возобновление после остывания
+--ai-tuner eco              # подбор разгона каждой карте замером (CMP, GTX 10/16, RTX 20-50)
+--ru                        # сообщения на дашборде HiveOS по-русски
 ```
 
 Хешрейт, температуры и шары появятся в панели HiveOS сами — отдельный флаг не нужен. `--api-bind 0.0.0.0:7777` добавляйте только если хотите ещё и собственный веб-дашборд майнера.
@@ -150,18 +152,18 @@ FORGE_AMD=1                 # только карты AMD (FORGE_AMD=0: толь
 | Cryptix (CYTX) | `cryptix` | BaikalMine · CryptixNetwork | 2% |
 | BTX (btx.dev) | `btx` | btx-pool.com | 2% |
 | Conflux (CFX) | `cfx` | HeroMiners · Kryptex | 1.5% |
-| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash | 1% |
-| Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool | 1% |
+| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash · AethelBlock | 1% |
+| Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool · AethelBlock | 1% |
 | NOID (Parano1d) | `noid` | InnovLab · LuckyPool · Suprnova | 1% |
 | Compute Substrate (CSD) | `csd` | LuckyPool | 1% |
-| QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool | 1% |
+| QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool · HeroMiners | 1% |
 | Xelis (XEL) | `xelis` | Kryptex · HeroMiners · K1Pool | 1% |
 | Proxima (PROX) | `prox` | InnovLab · K1Pool · HimPool · Suprnova · ProximaMine · CryoPool · LuckyPool | 1% |
-| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash · HeroMiners · BaikalMine | 1% |
-| Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool | 0.7% |
+| NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash · HeroMiners · BaikalMine · HimPool | 1% |
+| Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool · AethelBlock | 0.7% |
 | Quai (QUAI) | `kawpow` `--coin quai` | HeroMiners · Kryptex · K1Pool | 0.7% |
-| Neurai (XNA) | `kawpow` `--coin xna` | 2Miners · Vipor | 0.7% |
-| Zano (ZANO) | `zano` | LuckyPool · K1Pool | 0.7% |
+| Neurai (XNA) | `kawpow` `--coin xna` | 2Miners · Vipor · AethelBlock | 0.7% |
+| Zano (ZANO) | `zano` | LuckyPool · K1Pool · AethelBlock | 0.7% |
 
 Conflux требует около **9.4 ГБ видеопамяти** (набор данных 8.7 ГиБ), и это требование медленно растёт вместе с сетью:
 карты на 8 ГБ монету не потянут, на 10 ГБ впритык, от 11 ГБ спокойно. Майнер проверяет карту на
@@ -189,6 +191,10 @@ K1Pool на всех своих монетах пускает по аккаун�
 - **Эффективно на забитых ригах** — держит карты загруженными даже при слабом CPU, нескольких инстансах или медленных x1-райзерах.
 - **Один самодостаточный бинарь** — всё внутри; без CUDA runtime и разбросанных файлов ядер. Даже KawPow — один исполняемый файл.
 - **Встроенный разгон и кулеры** — фикс частот, оффсеты, лимит мощности и управление кулерами прямо из майнера — свой разгон на каждую карту, а ещё напряжение ядра на AMD и NVIDIA. Без сторонних утилит.
+- **AI-тюнер** — `--ai-tuner` подбирает каждой карте лучший разгон, майня и замеряя (больше всего хеша на ватт или больше всего хеша), сохраняет его и следит за ним; CMP, GTX 10 / 16 и RTX 20–50 на Linux и Windows.
+- **Разгон одной карты, пока остальные майнят** — `--oc-live` меняет частоты или лимит мощности одной карты у работающего майнера; остальные карты и счётчики продолжают работу.
+- **Дуал NEB** — NEB и вторая монета на тех же картах, время каждой карты делится между ними (`--algorithm1`, `--dual-split`).
+- **Видно, какая карта уронила риг** — карта со сбоем майнит в отдельном процессе, остальные продолжают; `--crash-report` и сообщения на дашборде HiveOS называют карту, из-за которой риг завис или перезагрузился (`--ru` — по-русски).
 - **Термозащита** — `--temp-limit` / `--temp-resume` сами ставят карту на паузу при перегреве ядра и возобновляют майнинг после остывания; `--mem-temp-limit` / `--mem-temp-resume` делают то же по температуре памяти на картах, которые её отдают.
 - **Multi-pool с failover** — обычный Stratum для всех монет. Шифрованный пул определяется сам, поэтому обычного `host:port` достаточно независимо от того, работает пул по TLS или нет; перечислите несколько адресов через запятую, и майнер перейдёт на следующий, когда пул отвалится. `--proxy` пускает все соединения через SOCKS5 или HTTP.
 - **Живой дашборд и API только для чтения** — таблица по картам закреплена сверху, лог прокручивается под ней (клавиша `L` — классический вид). Хешрейт по картам, температуры (в т.ч. VRAM на Windows), частоты, кулеры, мощность и шары, плюс показатель доставки — какую долю хешрейта пул реально засчитывает, — и эндпоинты JSON, Prometheus и Claymore-совместимый.
@@ -203,6 +209,8 @@ K1Pool на всех своих монетах пускает по аккаун�
 | Флаг | Env | Описание |
 |------|-----|----------|
 | `--algorithm` | `FORGE_ALGO` | `pearlhash`, `qhash`, `kawpow`, `cryptix`, `btx`, `xelis`, `cfx`, `noid`, `quantus`, `csd` (Compute Substrate), `zano`, `prox` (Proxima) или `neb` (NEB) (`qhash` — QubitCoin, `quantus` — Quantus: у обеих тикер QTC). |
+| `--algorithm1` | — | Дуал с `--algorithm neb`: вторая монета на тех же картах, со своими `--pool1` / `--wallet1` / `--worker1` (и частотами `--cclk1` … `--plimit1`). Время каждой карты делится между NEB и второй монетой, так что два хешрейта вместе дают время одной карты. |
+| `--dual-split` | — | Доля NEB во времени каждой карты в процентах, `10`–`90` (по умолчанию `50`); остальное — `--algorithm1`. |
 | `--coin` | `FORGE_COIN` | Монета KawPow: `rvn`, `quai` или `xna` (определяется по пулу; для Neurai / Vipor задавать явно). |
 | `--pool` | `FORGE_POOL` | Пул `host:port`. TLS определяется автоматически — префикс `ssl://` нужен только чтобы навязать его. Несколько адресов через запятую для failover. |
 | `--wallet` | `FORGE_WALLET` | Адрес кошелька для выплат. |
@@ -221,6 +229,10 @@ K1Pool на всех своих монетах пускает по аккаун�
 | `--no-color` / `--plain` | `FORGE_NO_COLOR` (или `NO_COLOR`) | Вывод только ASCII, без цвета; включается сам, когда консоли нет (PSEXEC, конвейер, cron). |
 | `--log` | `FORGE_LOG` | Сохранять вывод в файл (вместе с таблицами, без цветовых кодов). По умолчанию выключено, пишет в конец. |
 | `--v1-tui` | — | Запуститься в классическом прокручивающемся виде вместо закреплённой панели. Клавиша `L` переключает в любой момент. |
+| `--crash-report` | — | Какая карта уронила риг: чем кончились последние запуски (зависший или перезагрузившийся риг, убитый майнер) и первая карта, сообщившая об ошибке перед этим, с ошибками GPU из журнала драйвера. Майнер ведёт для этого журнал запусков и говорит то же при следующем старте (Linux: журнал ядра читается под root). `FORGE_GPU_WATCH=0` — без журнала. |
+| `--no-hive-msg` | `FORGE_HIVE_MSG=0` | HiveOS: ничего не отправлять в список сообщений рига на дашборде. По умолчанию майнер пишет туда разгон, который каждая карта приняла или отвергла, разлок CMP, карту, которая встала, вернулась, отвалилась с шины или перегрелась, карту, уронившую риг, и почему майнер остановился. |
+| `--ru` | `FORGE_LANG=ru` | Сообщения на дашборде HiveOS и `--crash-report` по-русски (также `--lang ru`); собственный лог майнера остаётся английским. |
+| `--no-isolate` | — | Все карты в одном процессе. По умолчанию карта, давшая сбой (Xid, недопустимое обращение CUDA), сутки майнит в отдельном процессе, чтобы её следующий сбой не останавливал остальные карты. |
 | `--cmp-driver` | — | Linux: скачать, проверить и поставить NVIDIA 610.43.03 — драйвер, под который собран разлок CMP (HiveOS: через его собственное обновление драйвера), затем перезагрузка. |
 | `--cmp-unlock-v2` | — | Linux: разлочить все CMP 40HX / 50HX / 70HX / 90HX рига за одну загрузку на уже стоящем драйвере (см. [ниже](#аппаратный-разлок-cmp-linux)). |
 | `--cmp-install` | — | Linux: поставить аппаратный разлок для CMP 40HX / 50HX / 70HX / 90HX (см. [ниже](#аппаратный-разлок-cmp-linux)). |
@@ -237,7 +249,7 @@ K1Pool на всех своих монетах пускает по аккаун�
 |------|-----|----------|
 | `--cclk` | `FORGE_CCLK` | Зафиксировать частоту ядра (МГц). |
 | `--coff` | `FORGE_COFF` | Оффсет ядра (МГц, +/−). |
-| `--mclk` | `FORGE_MCLK` | Зафиксировать частоту памяти (МГц). На GTX 10 / 16, RTX 20 и CMP — любая частота из списка карты (`810` сохраняет хешрейт Quantus и NOID при меньшей мощности); частота не из списка отклоняется с перечнем. На Linux с драйвером NVIDIA 595 или новее `405` держится и на RTX 20 / 30 / 40 / 50, а `5000` / `810` / `405` — на CMP 90HX и CMP 50HX. На Windows `405` и `810` держатся на RTX 40 / 50; мешать может монитор с высокой частотой обновления на майнящей карте (forge об этом скажет и продолжит майнить). При выходе память возвращается такой, какой была, в том числе частота из HiveOS; после падения — при следующем запуске. Pearl на CMP 50HX нужна быстрая память. |
+| `--mclk` | `FORGE_MCLK` | Зафиксировать частоту памяти (МГц). На GTX 10 / 16, RTX 20 и CMP — любая частота из списка карты (`810` сохраняет хешрейт Quantus и NOID при меньшей мощности); частота не из списка отклоняется с перечнем. На Linux с драйвером NVIDIA 595 или новее `405` держится и на RTX 20 / 30 / 40 / 50, а `5000` / `810` / `405` — на CMP 90HX и CMP 50HX. На Windows `405` и `810` держатся на RTX 40 / 50 на любом свежем драйвере; монитор на майнящей карте с частотой выше 144 Гц на время работы переводится на 144 Гц (см. `--keep-display-rate`). `0` оставляет частоту памяти карты как есть. При выходе память возвращается такой, какой была, в том числе частота из HiveOS; после падения — при следующем запуске. Pearl на CMP 50HX нужна быстрая память. |
 | `--moff` | `FORGE_MOFF` | Оффсет памяти (МГц, +/−). |
 | `--plimit` | `FORGE_PLIMIT` | Лимит мощности (Вт; на Windows с AMD — процент от лимита карты). |
 | `--vddoff` | — | Смещение напряжения ядра (мВ, со знаком; псевдоним `--vo`): AMD RX 6000 / 7000 / 9000 NVIDIA RTX 20 / 30 / 40 / 50 на Linux и Windows. Запрос, который карта не отработала (например, меньше её шага напряжения), откатывается и помечается как неприменённый (жёлтый `Volt`); карта продолжает майнить. |
@@ -246,6 +258,10 @@ K1Pool на всех своих монетах пускает по аккаун�
 | `--fan-curve` | `FORGE_FANCURVE` | Кривая температура→скорость, напр. `45:30,60:55,70:75,80:100`; своя кривая на каждую карту через `/` в порядке `--gpu`, `*` оставляет карту драйверу (NVIDIA; на AMD — `--fan`). |
 | `--oc-keep` | `FORGE_OC_KEEP=1` | Оставить разгон на картах после выхода майнера. |
 | `--oc-reset` | — | Вернуть карты в сток (штатный лимит мощности, без фиксации частот, оффсеты 0) и выйти — после падения или жёсткого убийства процесса. С `--gpu` — только эти карты. |
+| `--oc-live` | — | Менять разгон работающего майнера по одной карте прямо во время майнинга: `forge --oc-live --gpu 3 --coff 250` настраивает GPU 3, остальные карты продолжают майнить (без перезапуска, счётчики не сбрасываются). Принимает `--cclk`, `--coff`, `--moff`, `--plimit` (и `--vddoff` / `--vddc` на AMD) списками в порядке `--gpu`; `--mclk` остаётся таким, с каким майнер запущен. HiveOS: запустите в консоли рига или через *Run command*, а значения, которые оставляете, впишите в полётный лист для следующего старта. `--pid N` выбирает майнер, если их запущено несколько. |
+| `--ai-tuner [eco\|hash]` | — | CMP 30HX / 40HX / 50HX / 70HX / 90HX, GTX 10 / 16 и RTX 20–50, Linux и Windows: подбирает лучший разгон, майня и замеряя — частота памяти, фиксация и оффсет ядра, лимит мощности, напряжение — и майнит с ним; результат сохраняется для следующего старта и перепроверяется после обновления драйвера или майнера. `eco` (по умолчанию): больше всего хеша на ватт; `hash`: больше всего хеша в пределах мощности, которую карта брала раньше. Около 15 минут; Ctrl+C в любой момент возвращает карту как было. Список задаёт режим каждой карте в порядке `--gpu` (`eco,*,hash`). Заданное вами через `--mclk` / `--cclk` / `--coff` / `--vddoff` сохраняется; лимит мощности только снижается. |
+| `--ai-tuner-loss` · `--ai-tuner-time` · `--ai-tuner-retune` · `--ai-tuner-push` | — | Сколько хеша тюнер может уступить ради эффективности (по умолчанию 3 %) · самый долгий подбор в минутах (по умолчанию 15, 3–180) · подобрать заново, хотя результат сохранён · вести CMP 30HX / 40HX дальше их текущего оффсета ядра. |
+| `--keep-display-rate` | `FORGE_KEEP_DISPLAY_RATE=1` | Windows RTX 40 / 50 с `--mclk 405` / `810`: не трогать частоту обновления монитора. По умолчанию монитор выше 144 Гц на майнящей карте на время работы ставится на его самую высокую частоту не выше 144 Гц (более высокая держит память на полной скорости) и возвращается при выходе майнера. |
 
 ```text
 # по-картово (значения по порядку --gpu)
