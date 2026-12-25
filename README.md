@@ -5,10 +5,10 @@
   </picture>
 </p>
 
-<p align="center"><b>A fast, native NVIDIA and AMD GPU miner — Pearl (PRL), QubitCoin (QTC), KawPow (Ravencoin, Quai, Neurai), Cryptix (CYTX), BTX (btx.dev), Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB, Parallax (LAX) and z0 (Z0)</b></p>
+<p align="center"><b>A fast, native NVIDIA and AMD GPU miner — Pearl (PRL), QubitCoin (QTC), KawPow (Ravencoin, Quai, Neurai), Cryptix (CYTX), BTX (btx.dev), Xelis (XEL), Conflux (CFX), NOID (Parano1d), Quantus (QTC), Compute Substrate (CSD), Zano (ZANO), Proxima (PROX), NEB, Parallax (LAX), z0 (Z0) and Tenrai (TRAI)</b></p>
 
 <p align="center">
-  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.2.1"></a>
+  <a href="https://github.com/0xHashRaptor/ForgeMiner/releases"><img src="assets/badge_version.svg" alt="version 2.3.0"></a>
   <a href="#download"><img src="assets/badge_platform.svg" alt="platform: Windows | Linux | HiveOS | Docker"></a>
   <a href="#supported-gpus"><img src="assets/badge_gpu.svg" alt="GPU: NVIDIA Pascal–RTX 50 + CMP | AMD RX 400–9000"></a>
 </p>
@@ -38,7 +38,7 @@
 
 ## Overview
 
-ForgeMiner is a high-performance, fully native NVIDIA and AMD GPU miner. It talks to NVIDIA cards directly through the CUDA Driver API and to AMD Radeon through OpenCL — no Python, no WSL, no extra runtimes — so it starts instantly and runs lean even on low-spec rigs. It mines **Pearl (PRL)**, **QubitCoin (QTC)**, **KawPow** (Ravencoin RVN, Quai QUAI, Neurai XNA), **Cryptix (CYTX)**, **BTX (btx.dev)**, **Xelis (XEL)**, **Conflux (CFX)**, **NOID (Parano1d)**, **Quantus (QTC)**, **Compute Substrate (CSD)**, **Zano (ZANO)**, **Proxima (PROX)**, **NEB** and **Parallax (LAX)** from a single binary — pick the coin with one flag — and more coins are on the way. NVIDIA and AMD cards mine side by side in one rig.
+ForgeMiner is a high-performance, fully native NVIDIA and AMD GPU miner. It talks to NVIDIA cards directly through the CUDA Driver API and to AMD Radeon through OpenCL — no Python, no WSL, no extra runtimes — so it starts instantly and runs lean even on low-spec rigs. It mines **Pearl (PRL)**, **QubitCoin (QTC)**, **KawPow** (Ravencoin RVN, Quai QUAI, Neurai XNA), **Cryptix (CYTX)**, **BTX (btx.dev)**, **Xelis (XEL)**, **Conflux (CFX)**, **NOID (Parano1d)**, **Quantus (QTC)**, **Compute Substrate (CSD)**, **Zano (ZANO)**, **Proxima (PROX)**, **NEB**, **Parallax (LAX)**, **z0 (Z0)** and **Tenrai (TRAI)** from a single binary — pick the coin with one flag — and more coins are on the way. NVIDIA and AMD cards mine side by side in one rig.
 
 Every algorithm ships a separate per-architecture build for each supported card, auto-selected at launch, so each GPU runs at its peak. Rigs with CMP 40HX, 50HX, 70HX or 90HX get built-in hardware unlock on Linux via one command, on any kernel — see [CMP hardware unlock](#cmp-hardware-unlock-linux).
 
@@ -67,14 +67,15 @@ Grab the latest build from the [**Releases**](https://github.com/0xHashRaptor/Fo
 
 ### Windows
 1. Download and unpack the Windows release.
-2. Open the `.bat` for your coin/pool/region and set your wallet and worker. There is one folder per coin, 207 ready-made launchers in all (`-SSL` = encrypted connection):
-   - `Pearl (PRL)\` — 40: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash, AethelBlock
-   - `Ravencoin (RVN)\` — 18 · `Quai (QUAI)\` — 14 · `Neurai (XNA)\` — 5
-   - `Conflux (CFX)\` — 10 · `Xelis (XEL)\` — 11
-   - `Quantus (QTC)\` — 12 · `z0 (Z0)\` — 10 · `QubitCoin (QTC)\` — 12 · `NOID (Parano1d)\` — 7 · `Zano (ZANO)\` — 5 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
-   - `Proxima (PROX)\` — 19: InnovLab, K1Pool, HimPool, Suprnova, ProximaMine, CryoPool, LuckyPool
-   - `NEB\` — 31: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine, HimPool
+2. Open the `.bat` for your coin/pool/region and set your wallet and worker. There is one folder per coin, 318 ready-made launchers in all (`-SSL` = encrypted connection):
+   - `Pearl (PRL)\` — 55: HeroMiners, Kryptex, LuckyPool, Peryn, BaikalMine, 2Miners, AlphaPool, K1Pool, Pearlhash, AethelBlock, Suprnova
+   - `Ravencoin (RVN)\` — 25 · `Quai (QUAI)\` — 22 · `Neurai (XNA)\` — 5
+   - `Conflux (CFX)\` — 14 · `Xelis (XEL)\` — 19
+   - `Quantus (QTC)\` — 30 · `z0 (Z0)\` — 10 · `QubitCoin (QTC)\` — 14 · `NOID (Parano1d)\` — 20 · `Zano (ZANO)\` — 11 · `Compute Substrate (CSD)\` — 2 · `Cryptix (CYTX)\` — 2 · `BTX\` — 1
+   - `Proxima (PROX)\` — 28: InnovLab, K1Pool, HimPool, Suprnova, ProximaMine, CryoPool, LuckyPool
+   - `NEB\` — 44: InnovLab, K1Pool, Suprnova, AethelBlock, CryoPool, LuckyPool, 2Miners, Pearlhash, HeroMiners, BaikalMine, HimPool
    - `Parallax (LAX)\` — 7: Rplant, CoolPool
+   - `Tenrai (TRAI)\` — 9: AriaPool, InnovLab, Suprnova, Tenrai
 3. Double-click to start. Run as Administrator to apply the built-in overclock. AMD cards use the same `.bat` files.
 
 ### Linux
@@ -110,6 +111,8 @@ chmod +x forge
 ./forge --algorithm neb --wallet YOUR_NEB_ADDRESS --pool neb.innovlab.cc:4370 --worker rig01
 # Parallax (LAX): your Parallax address, 0x and 40 hex digits
 ./forge --algorithm xhash --wallet YOUR_LAX_WALLET --pool stratum-eu.rplant.xyz:7159 --worker rig01
+# Tenrai (TRAI): your trai1... address; every Tenrai pool takes TLS only, so host:port is enough
+./forge --algorithm tenq --wallet YOUR_TRAI_ADDRESS --pool trai.ariabrain.com:28741 --worker rig01
 ```
 
 The Linux binary is built against **glibc 2.17**, so it runs on anything from CentOS 7 / Ubuntu 14.04 upwards — no CUDA toolkit, no extra libraries, just the NVIDIA driver. AMD cards need the amdgpu driver and AMD's OpenCL runtime (ROCm; HiveOS has both), and the miner run as root or by a user in the `render` group. Add `--api-bind 0.0.0.0:7777` to any of the commands above and open `http://<rig>:7777` for the built-in dashboard.
@@ -131,7 +134,7 @@ ForgeMiner is also in HiveOS's built-in miner list; new versions appear there on
 *Extra config* accepts **both** forms, one per line, and you can mix them:
 
 ```
-FORGE_ALGO=xelis            # or pearlhash / qhash / kawpow / cryptix / btx / cfx / noid / quantus / z0 / csd / zano / prox / neb / xhash
+FORGE_ALGO=xelis            # or pearlhash / qhash / kawpow / cryptix / btx / cfx / noid / quantus / z0 / csd / zano / prox / neb / xhash / tenq
 FORGE_COIN=xna              # KawPow only: rvn | quai | xna
 --gpu 0,1,3                 # mine only these cards
 --kernel 2                  # Pearl, RTX 50: the lower-power kernel (default 1 = the fastest)
@@ -143,6 +146,7 @@ FORGE_AMD=1                 # AMD cards only (FORGE_AMD=0: NVIDIA cards only)
 --cmp-install               # unlock any CMP 40HX/50HX/70HX/90HX on the rig (safe to leave in permanently)
 --temp-limit 80 --temp-resume 70   # pause a card on overheat, resume once it cools
 --watchdog restart          # a card that hangs without an error: start the miner again
+--watchdog reboot           # or reboot the rig, also for a card the driver has lost
 --ai-tuner eco              # tune each card's overclock by measuring it (CMP, GTX 10/16, RTX 20-50)
 --ru                        # HiveOS dashboard messages in Russian
 ```
@@ -161,19 +165,20 @@ Ready-made flight sheets: **[forgeminer.org/#flightsheets](https://forgeminer.or
 | BTX (btx.dev) | `btx` | btx-pool.com | 2% |
 | Parallax (LAX) | `xhash` | Rplant · CoolPool | 2% |
 | Conflux (CFX) | `cfx` | HeroMiners · Kryptex | 1.5% |
-| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash · AethelBlock | 1% |
-| Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool · AethelBlock | 1% |
+| Pearl (PRL) | `pearlhash` | HeroMiners · Kryptex · BaikalMine · LuckyPool · Peryn · 2Miners · AlphaPool · K1Pool · Pearlhash · AethelBlock · Suprnova | 1% |
+| Quantus (QTC) | `quantus` | HeroMiners · Kryptex · LuckyPool · BaikalMine · K1Pool · AethelBlock · AlphaPool · Suprnova | 1% |
 | z0 (Z0) | `z0` | HimPool · InnovLab | 1% |
-| NOID (Parano1d) | `noid` | InnovLab · LuckyPool · Suprnova | 1% |
+| NOID (Parano1d) | `noid` | InnovLab · LuckyPool · Suprnova · HeroMiners | 1% |
 | Compute Substrate (CSD) | `csd` | LuckyPool | 1% |
-| QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool · HeroMiners | 1% |
-| Xelis (XEL) | `xelis` | Kryptex · HeroMiners · K1Pool | 1% |
+| QubitCoin (QTC) | `qhash` | LuckyPool · K1Pool · HeroMiners · Suprnova | 1% |
+| Xelis (XEL) | `xelis` | Kryptex · HeroMiners · K1Pool · Suprnova | 1% |
 | Proxima (PROX) | `prox` | InnovLab · K1Pool · HimPool · Suprnova · ProximaMine · CryoPool · LuckyPool | 1% |
 | NEB | `neb` | InnovLab · K1Pool · Suprnova · AethelBlock · CryoPool · LuckyPool · 2Miners · Pearlhash · HeroMiners · BaikalMine · HimPool | 1% |
-| Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool · AethelBlock | 0.7% |
-| Quai (QUAI) | `kawpow` `--coin quai` | HeroMiners · Kryptex · K1Pool | 0.7% |
+| Tenrai (TRAI) | `tenq` | AriaPool · InnovLab · Suprnova · Tenrai | 1% |
+| Ravencoin (RVN) | `kawpow` | Kryptex · HeroMiners · 2Miners · RavenMiner · K1Pool · AethelBlock · Suprnova | 0.7% |
+| Quai (QUAI) | `kawpow` `--coin quai` | HeroMiners · Kryptex · K1Pool · AlphaPool | 0.7% |
 | Neurai (XNA) | `kawpow` `--coin xna` | 2Miners · Vipor · AethelBlock | 0.7% |
-| Zano (ZANO) | `zano` | LuckyPool · K1Pool · AethelBlock | 0.7% |
+| Zano (ZANO) | `zano` | LuckyPool · K1Pool · AethelBlock · HeroMiners | 0.7% |
 
 Conflux needs about **9.4 GB of video memory** (an 8.7 GiB dataset), and that requirement grows slowly as the chain
 advances: 8 GB cards cannot mine it, 10 GB is tight, 11 GB and up is fine. The miner checks
@@ -186,6 +191,7 @@ newer, RX Vega included; on InnovLab, HimPool, Suprnova, ProximaMine, CryoPool a
 NEB: the wallet is your NEB address (neb1...), on K1Pool your K1Pool account (Kr...). NEB reads its dataset file `neb-datasets.bin`
 (16 MB, in every release package next to the miner); when it is missing, the miner downloads it once and checks it.
 Parallax: the wallet is your Parallax address, 0x and 40 hex digits (Parallax Wallet, or MetaMask and others with the Parallax network, chain ID 2110). Parallax runs on the GTX 10-series and newer and on AMD RX 400 and newer.
+Tenrai: the wallet is your Tenrai address (trai1..., lowercase). Every Tenrai pool takes TLS only, so host:port is enough. Tenrai runs on the GTX 10-series and newer, the CMP 30HX to 90HX included, and on AMD RX 400 and newer, RX Vega included; its dataset takes 2 GB of the card's memory, and the miner needs about 2.3 GB free.
 K1Pool logs in with your K1Pool account (Kr...) on every coin it runs.
 
 The dev fee is interleaved (no graph dips) and verifiable on your pool. *More algorithms are on the way.*
@@ -194,7 +200,7 @@ The dev fee is interleaved (no graph dips) and verifiable on your pool. *More al
 
 ## Features
 
-- **Multiple coins, one binary** — Pearl, QubitCoin, KawPow (RVN / QUAI / XNA), Cryptix, BTX, Xelis, Conflux, NOID, Quantus, Compute Substrate, Zano, Proxima, NEB, Parallax or z0; select with `--algorithm`.
+- **Multiple coins, one binary** — Pearl, QubitCoin, KawPow (RVN / QUAI / XNA), Cryptix, BTX, Xelis, Conflux, NOID, Quantus, Compute Substrate, Zano, Proxima, NEB, Parallax, z0 or Tenrai; select with `--algorithm`.
 - **Architecture-tuned kernels** — a dedicated kernel per GPU generation (Pascal / Volta / Turing / Ampere / Ada / Blackwell, AMD RDNA 1–4), auto-selected at launch.
 - **NVIDIA and AMD in one rig** — Radeon RX 400 / 500, RX Vega and RX 5000 / 6000 / 7000 / 9000 mine every coin except BTX with the same command lines, on Linux / HiveOS and Windows. A mixed rig runs in one ForgeMiner: NVIDIA cards are numbered first, then AMD.
 - **CMP 40HX / 50HX / 70HX / 90HX hardware unlock (Linux)** — one embedded command unlocks any of these cards from the stock throttled hashrate to full speed; no external scripts, no exact kernel requirement (driver 610.43.03 still required).
@@ -210,7 +216,7 @@ The dev fee is interleaved (no graph dips) and verifiable on your pool. *More al
 - **Mining on a PC people use** — `--gpu-usage 70` keeps each card busy only 70 % of the time and leaves the rest to other programs, so video and light games stay smooth while it mines; the hashrate is lower by as much. `--vram-limit 2` keeps the miner under 2 GB of video memory on a card, so games keep the rest (Pearl mines a smaller batch, Xelis fewer nonces at once). One value for every card, or a list in the order of `--gpu`.
 - **Multi-pool with fail-over** — standard Stratum for every coin. An encrypted pool is detected on its own, so a bare `host:port` works whether the pool speaks TLS or not; list several addresses through a comma and the miner moves to the next one when a pool drops. `--proxy` sends every connection through SOCKS5 or HTTP.
 - **Live dashboard & API** — the per-card table stays pinned at the top with the log scrolling underneath (press `L` for the classic view). Per-GPU hashrate, temps (incl. VRAM on Windows), clocks, fans, power and shares, plus a delivery figure showing how much of the hashrate the pool actually credits — and JSON, Prometheus and Claymore-compatible endpoints. With `--api-control` scripts can pause and resume the cards without dropping the pool connection.
-- **Looks after itself** — a card that fails is started again while the others keep mining, a dropped or silent pool is reconnected, and a card that hangs without any error is reported (`--watchdog restart` starts the miner again). See [When a card fails](#when-a-card-fails).
+- **Looks after itself** — a card that fails is started again while the others keep mining, a dropped or silent pool is reconnected, and a card that hangs without any error is reported (`--watchdog restart` starts the miner again, `--watchdog reboot` reboots the rig). See [When a card fails](#when-a-card-fails).
 - **HiveOS ready** — drops straight into a custom-miner slot.
 
 ---
@@ -221,7 +227,7 @@ Most command-line flags have a `FORGE_*` environment-variable twin — handy for
 
 | Flag | Env | Description |
 |------|-----|-------------|
-| `--algorithm` | `FORGE_ALGO` | `pearlhash`, `qhash`, `kawpow`, `cryptix`, `btx`, `xelis`, `cfx`, `noid`, `quantus`, `csd` (Compute Substrate), `zano`, `prox` (Proxima), `neb` (NEB), `xhash` (Parallax) or `z0` (z0, merged mined with Quantus) (`qhash` = QubitCoin, `quantus` = Quantus — both use the ticker QTC). |
+| `--algorithm` | `FORGE_ALGO` | `pearlhash`, `qhash`, `kawpow`, `cryptix`, `btx`, `xelis`, `cfx`, `noid`, `quantus`, `csd` (Compute Substrate), `zano`, `prox` (Proxima), `neb` (NEB), `xhash` (Parallax), `z0` (z0, merged mined with Quantus) or `tenq` (Tenrai) (`qhash` = QubitCoin, `quantus` = Quantus — both use the ticker QTC). |
 | `--algorithm1` | — | Dual mining with `--algorithm neb`: a second coin on the same cards, with its own `--pool1` / `--wallet1` / `--worker1` (and `--cclk1` … `--plimit1` clocks). Each card's time is shared between NEB and the second coin, so the two hashrates together make up one card's time. |
 | `--dual-split` | — | NEB's share of each card's time in percent, `10`–`90` (default `50`); the rest goes to `--algorithm1`. |
 | `--coin` | `FORGE_COIN` | KawPow coin: `rvn`, `quai` or `xna` (auto-detected from the pool; set explicitly for Neurai / Vipor). |
@@ -248,7 +254,7 @@ Most command-line flags have a `FORGE_*` environment-variable twin — handy for
 | `--no-hive-msg` | `FORGE_HIVE_MSG=0` | HiveOS: send nothing to the rig's message list in the dashboard. By default the miner posts there the overclock each card took or refused, the CMP unlock, a card that stopped, came back, fell off the bus or overheated, the card that took the rig down and why the miner stopped. |
 | `--ru` | `FORGE_LANG=ru` | The HiveOS dashboard messages and `--crash-report` in Russian (also `--lang ru`); the miner's own log stays in English. |
 | `--no-isolate` | — | Every card in one process. By default a card that faulted (an Xid, a CUDA illegal access) mines in a process of its own for a day, so that its next fault does not stop the other cards. |
-| `--watchdog` | `FORGE_WATCHDOG` | What to do when a card should be mining but gives no work back for 10 minutes and the driver reports no error: `warn` (default: the log and the HiveOS message list), `restart` (start the miner again), `exit` (end it, for a script or a service around it), `off`. |
+| `--watchdog` | `FORGE_WATCHDOG` | What to do when a card should be mining but gives no work back for 10 minutes and the driver reports no error: `warn` (default: the log and the HiveOS message list), `restart` (start the miner again), `reboot` (reboot the rig; also for a card the driver has lost, off the PCIe bus, which nothing else brings back: at most 3 times in 24 hours, and no more over a card that 2 reboots have not brought back. Linux: run as root; Windows: after a minute's notice. Outside HiveOS the miner has to start with the system), `exit` (end it, for a script or a service around it), `off`. |
 | `--watchdog-time` | `FORGE_WATCHDOG_TIME` | After how many minutes, 3–1440 (default 10). |
 | `--api-control` | `FORGE_API_CONTROL=1` | Let scripts pause and resume mining over the [API](#pause-and-resume). Off by default. |
 | `--api-token` | `FORGE_API_TOKEN` | The secret the control asks for; required when the API is bound to an address other machines can reach. |
@@ -267,19 +273,30 @@ Most command-line flags have a `FORGE_*` environment-variable twin — handy for
 | Flag | Env | Description |
 |------|-----|-------------|
 | `--cclk` | `FORGE_CCLK` | Lock core clock (MHz). |
+| `--cclk-mode 1` | `FORGE_CCLK_MODE` | NVIDIA RTX 20 and newer: hold the `--cclk` clock in the driver's second way, which NVIDIA made for more work per watt; a driver without it locks the clock as usual. |
 | `--coff` | `FORGE_COFF` | Core clock offset (MHz, +/−); it goes on a working card in steps. On Windows the card's own voltage curve (Afterburner) is kept with `--coff`, `--moff` and `--ai-tuner`. |
-| `--mclk` | `FORGE_MCLK` | Lock memory clock (MHz). On GTX 10 / 16, RTX 20 and CMP any clock the card lists (`810` keeps Quantus and NOID at full hashrate for less power); a clock the card does not list is refused with the list. On Linux `405` also holds on the RTX 20 / 30 / 40 / 50 (driver 595 or newer; an older driver is tried too), and `5000` / `810` / `405` on the CMP 90HX and CMP 50HX. On Windows `405` and `810` hold on the RTX 40 / 50 on any recent driver; a monitor above 144 Hz on the mining card is turned down to 144 Hz for the run (see `--keep-display-rate`); while the desktop on that card is in use the memory runs at full speed and goes down again when the screen is idle (see `--keep-mclk`). `0` leaves the card's memory clock as it is. On exit the memory goes back to what it was, including a clock set in HiveOS; after a crash it is put back at the next start. Pearl on the CMP 50HX needs fast memory. |
+| `--mclk` | `FORGE_MCLK` | Lock memory clock (MHz). On GTX 10 / 16, RTX 20 and CMP any clock the card lists (`810` keeps Quantus and NOID at full hashrate for less power); a clock the card does not list is refused with the list. On Linux `405` also holds on the RTX 20 / 30 / 40 / 50 (driver 595 or newer; an older driver is tried too), and `5000` / `810` / `405` on the CMP 90HX and CMP 50HX. On Windows `405` and `810` hold on the RTX 40 / 50 on any recent driver; a monitor above 144 Hz on the mining card is turned down to 144 Hz for the run (see `--keep-display-rate`); while the desktop on that card is in use the memory runs at full speed and goes down again when the screen is idle (see `--keep-mclk`). `0` leaves the card's memory clock as it is. On exit the memory goes back to what it was, including a clock set in HiveOS; after a crash it is put back at the next start. Pearl on the CMP 50HX needs fast memory. AMD RX 7000 on Linux can hang with a memory clock under its own and an RX 9000 does not take every one, so forge holds the memory in the nearest of the card's own states instead, at idle too: `900` on an RX 7700 XT is 772, `1075` stays at its own 1125. |
 | `--moff` | `FORGE_MOFF` | Memory clock offset (MHz, +/−). |
-| `--plimit` | `FORGE_PLIMIT` | Power limit (Watts; on Windows with AMD, percent of the card's limit). |
+| `--dag-reset-mclock on` | `FORGE_DAG_RESET_MCLOCK` | NVIDIA: take the memory offset off for the seconds a DAG is built (KawPow, Zano, Conflux) and put it back after: a memory at the edge of its overclock can write a wrong piece of the DAG, which costs shares until the next epoch. |
+| `--plimit` | `FORGE_PLIMIT` | Power limit (Watts). On AMD also a signed percent of the card's own limit (`-10`); on Windows AMD takes only the percent. |
 | `--vddoff` | — | Core voltage offset (mV, signed; alias `--vo`): AMD RX 6000 / 7000 / 9000, NVIDIA RTX 20 / 30 / 40 / 50 on Linux and Windows. A request the card does not apply — for example one smaller than its voltage step — is put back and marked not applied (yellow in `Volt`); the card keeps mining. |
-| `--vddc` | — | Core voltage (mV; alias `--vcore`): AMD RX 5000 / 6000 (RX 7000 / 9000 take only the offset), NVIDIA RTX 20 / 30 / 40 / 50 on Linux and Windows (on Windows the RTX 40 takes only the offset). `--voltage-info --gpu <list>` shows what a card offers; after a hard kill the next start puts the voltage and the memory back by itself (`--voltage-recover` does the same by hand). |
+| `--vddc` | — | Core voltage (mV; alias `--vcore`): AMD RX 5000, on Linux also RX 400 / 500 and Vega, on Windows also RX 6000 (RX 6000 on Linux and RX 7000 / 9000 take only the offset, `--vddoff`; an RX 5000 needs 20–30 mV more on KawPow than on Pearl), NVIDIA RTX 20 / 30 / 40 / 50 on Linux and Windows (on Windows the RTX 40 takes only the offset). `--voltage-info --gpu <list>` shows what a card offers; after a hard kill the next start puts the voltage and the memory back by itself (`--voltage-recover` does the same by hand). |
+| `--socvdd` · `--socclk` | `FORGE_SOCVDD` · `FORGE_SOCCLK` | AMD on Linux: highest SoC voltage (mV; RX 5000 / 6000) and SoC clock (MHz; Vega, RX 5000 / 6000). It is watts on every coin: an RX 6700 XT does as much with `875` as with its own 1150. Leave it alone with the memory over the clock the card came with: at 1075 MHz and 925 mV that card dropped off the bus and the rig hung. |
+| `--fclk` | `FORGE_FCLK` | RX 7000 on Linux: highest clock of the fabric between the core and the memory (MHz), by the card's own states: an RX 7700 XT has 601, 1000, 1200, 1600 and up to 2301. Most coins need less than the driver gives it: fewer watts at the same rate. |
+| `--mvddc` · `--vddci` | `FORGE_MVDDC` · `FORGE_VDDCI` | AMD on Linux: memory voltage (mV; alias `--mvdd`; RX 400 / 500, Vega, RX 5000 / 6000) and memory controller voltage (mV; RX 400 / 500, RX 5000 / 6000). |
+| `--vmin` | `FORGE_VMIN` | RX 5000 / 6000 on Linux: the voltage the core never goes under (mV, 700–1000). An RX 6000 stands at about 860 mV under load however slow its clock is; with a lower `--cclk` and `--vmin 750` it goes as low as that clock allows, for fewer watts at the same rate on a coin that waits for the memory. Such a card is restarted for it once after each boot of the rig, as the miner starts (a few seconds; needs root and nothing else running on the AMD cards). An RX 5000 takes a `--vddc` under its own 750 mV only with it. |
+| `--mstate` | `FORGE_MSTATE` | AMD on Linux: hold the memory in one of its states, `0` = the lowest (not on Vega). For coins that live off the core: fewer watts at the same rate. `auto` lets the driver choose, where HiveOS holds an overclocked card at the top one: the right value for an RX 400 / 500, which can hang when held in state 0 on a coin that uses its memory. |
+| `--cstate` · `--aggressive 1` | `FORGE_CSTATE` · `FORGE_AGGRESSIVE` | RX 400 / 500 on Linux: hold the core in one state · put the core clock and voltage on every core state. |
+| `--tref` · `--mtiming` | `FORGE_TREF` · `FORGE_MTIMING` | AMD memory timings on Linux: RX 400 / 500, Vega 56 / 64. `--tref 20` sets the refresh interval, `--mtiming ref=20:rfc=95` any timing by name. On while the memory works at its full clock; the card's own come back when the miner exits. Too long an interval gives wrong results, too tight a timing can hang the card. |
 | `--fan` | `FORGE_FAN` | Fixed fan speed (%). |
-| `--fan-curve` | `FORGE_FANCURVE` | Temperature→speed curve, e.g. `45:30,60:55,70:75,80:100`; one curve per card split by `/` in `--gpu` order, `*` leaves a card to the driver (NVIDIA; on AMD use `--fan`). |
+| `--fan-curve` | `FORGE_FANCURVE` | Temperature→speed curve, e.g. `45:30,60:55,70:75,80:100`; one curve per card split by `/` in `--gpu` order, `*` leaves a card to the driver (NVIDIA, and AMD on Linux). |
+| `--fan-target` | `FORGE_FAN_TARGET` | Hold the core at this temperature (°C), NVIDIA, and AMD on Linux: the fan goes as fast as that takes. |
+| `--fan-target-mem` | `FORGE_FAN_TARGET_MEM` | Hold the memory at this temperature (°C) on cards that report one; the core stays at 75 °C or at `--fan-target`. |
 | `--oc-keep` | `FORGE_OC_KEEP=1` | Leave the overclock on the cards when the miner exits. |
 | `--oc-reset` | — | Put the cards back to stock (default power limit, clock locks released, offsets 0) and exit — after a crash or a hard kill. With `--gpu` only those cards. |
-| `--oc-live` | — | Change the overclock of the running miner card by card while it mines: `forge --oc-live --gpu 3 --coff 250` sets GPU 3 and every other card keeps mining (no restart, the counters keep going). Takes `--cclk`, `--coff`, `--moff`, `--plimit` (and `--vddoff` / `--vddc` on AMD) as lists in `--gpu` order; `--mclk` stays as the miner started it. HiveOS: run it in the rig's shell or with *Run command*, and put the values you keep into the flight sheet for the next start. `--pid N` picks one miner when several run. |
-| `--ai-tuner [eco\|hash]` | — | CMP 30HX / 40HX / 50HX / 70HX / 90HX, GTX 10 / 16 and RTX 20–50, Linux and Windows: finds the best overclock by mining and measuring — memory clock, core lock and offset, power limit, voltage — then mines with it; the result is saved and used at the next start, and checked again after a driver or miner update. `eco` (default): the most hash per watt; `hash`: the most hash within the power the card drew before. About 15 minutes; Ctrl+C at any time puts the card back. A list gives each card its own mode in `--gpu` order (`eco,*,hash`). What you set with `--mclk` / `--cclk` / `--coff` / `--vddoff` is kept; the power limit is only ever lowered. |
-| `--ai-tuner-loss` · `--ai-tuner-time` · `--ai-tuner-retune` · `--ai-tuner-push` | — | The hash the tuner may give up for efficiency (default 3 %) · the longest tuning run in minutes (default 15, 3–180) · tune again although a result is saved · also take a CMP 30HX / 40HX past the core offset it has. |
+| `--oc-live` | — | Change the overclock of the running miner card by card while it mines: `forge --oc-live --gpu 3 --coff 250` sets GPU 3 and every other card keeps mining (no restart, the counters keep going). Takes `--cclk`, `--coff`, `--moff`, `--plimit` (on NVIDIA also `--cclk-mode`; on AMD also the voltages, `--socclk`, `--fclk`, `--mstate`, `--cstate`, `--aggressive` and the memory timings) as lists in `--gpu` order; `--mclk` stays as the miner started it. HiveOS: run it in the rig's shell or with *Run command*, and put the values you keep into the flight sheet for the next start. `--pid N` picks one miner when several run. |
+| `--ai-tuner [eco\|hash]` | — | NVIDIA CMP 30HX / 40HX / 50HX / 70HX / 90HX, GTX 10 / 16 and RTX 20–50 on Linux and Windows; AMD RX 400 / 500, Vega 56 / 64 and RX 5000–9000 on Linux: finds the best overclock by mining and measuring — memory clock, core lock and offset, power limit, voltage — then mines with it; the result is saved and used at the next start, and checked again after a driver or miner update. `eco` (default): the most hash per watt; `hash`: the most hash within the power the card drew before. About 15 minutes; AMD cards are tuned one after another, about 20 minutes each, while the others mine. Ctrl+C at any time puts the card back. A list gives each card its own mode in `--gpu` order (`eco,*,hash`). What you set with `--mclk` / `--cclk` / `--coff` / `--vddoff` is kept; the power limit is only ever lowered. On a rig whose system sets the overclock again by itself (a service), stop that service while it tunes. A rig with both brands: the NVIDIA cards and the AMD cards are tuned in separate runs, `--gpu` with the numbers of one brand. Cards of the same model: what the first one came out with is tried on the others first, so each of them takes minutes. KawPow, Zano and NEB on AMD: what a card gives changes with every program of the coin, so the card that is tuned stays on one of them; what it finds after the chain has moved on is checked and not sent. The other cards mine as they are. |
+| `--ai-tuner-loss` · `--ai-tuner-time` · `--ai-tuner-retune` · `--ai-tuner-push` | — | The hash the tuner may give up for efficiency (default 3 %) · the longest tuning run in minutes (default 15, on AMD about 20 for each card; 3–180) · tune again although a result is saved (what only may have been why a card or the rig failed is tried again too) · also take a CMP 30HX / 40HX past the core offset it has. |
 | `--keep-display-rate` | `FORGE_KEEP_DISPLAY_RATE=1` | Windows RTX 40 / 50 with `--mclk 405` / `810`: leave the monitor refresh rate alone. By default a display above 144 Hz on the mining card is set to its highest rate at 144 Hz or below for the run (a faster one keeps the memory at full speed) and put back when the miner exits. |
 | `--keep-mclk` | `FORGE_KEEP_MCLK=1` | Windows, `--mclk 405` / `810` on the card the monitor is plugged into: hold the memory clock while the desktop is in use too. By default the memory runs at full speed meanwhile and goes down again when the monitor is off or nothing moves on it: each redraw at a low memory clock stops the mining for a moment, up to a third of the hashrate. |
 
@@ -291,6 +308,7 @@ Most command-line flags have a `FORGE_*` environment-variable twin — handy for
 --gpu 0,1,2,6 --cclk 1500,1500,*,1500 --fan 70,70,*,70
 ```
 GeForce cards have a ~30% hardware fan floor; the driver's automatic control is restored on exit. AMD clocks, voltage, power limit and fans are put back on exit too (`--oc-keep` leaves the overclock on).
+On a Linux that is not a mining OS (Ubuntu) AMD cards take an overclock only with `amdgpu.ppfeaturemask=0xffffffff` on the kernel command line; HiveOS has it on.
 </details>
 
 ---
@@ -301,9 +319,10 @@ Nothing to switch on, this is how the miner works by default:
 
 - **A card reports an error** — it is started again by itself after a short wait (10 seconds, longer each time in a row, up to 10 minutes) while the other cards keep mining. If the driver refuses the card until the process ends, the miner restarts itself.
 - **A card faults** (an Xid, a CUDA illegal access) — for a day it mines in a process of its own, so its next fault does not stop the others (`--no-isolate` turns this off).
-- **The pool drops or goes silent** — the miner reconnects, or moves to the next address in the list.
+- **A card falls off the PCIe bus** (Xid 79) — it stays down and the other cards keep mining; the miner does not restart for it, as only a reboot of the rig brings such a card back (`--watchdog reboot` does that).
+- **The pool drops or goes silent** — the miner reconnects, or moves to the next address in the list; after a minute without a pool the cards rest until a job comes.
 - **A card overheats** — with `--temp-limit` / `--mem-temp-limit` it pauses and resumes once it has cooled.
-- **A card hangs without any error** — after 10 minutes without work from it the log and the HiveOS message list name the card. `--watchdog restart` restarts the miner then, `--watchdog exit` ends it so that your own script or service can act, `--watchdog-time` changes the 10 minutes.
+- **A card hangs without any error** — after 10 minutes without work from it the log and the HiveOS message list name the card. `--watchdog restart` restarts the miner then, `--watchdog reboot` reboots the rig, `--watchdog exit` ends it so that your own script or service can act, `--watchdog-time` changes the 10 minutes.
 - **The whole rig froze or rebooted** — `forge --crash-report` names the card that failed first.
 
 `--no-recover` turns the automatic restarts off.
@@ -404,7 +423,7 @@ Kernels are tuned per architecture, so a whole generation is covered — desktop
 | **AMD Vega** (GCN 5) | Vega 64 · Vega 56 *(no Conflux: 8 GB)* |
 | **AMD Polaris** (RX 400 / 500) | 590 · 580 · 570 · 480 · 470 *(stock driver; no Conflux)* |
 
-*Every coin runs on every listed generation, with these exceptions: **BTX** needs Volta (Tesla V100) or Turing (RTX 20 / CMP 40HX-70HX) and newer, not Pascal or the CMP 170HX; **Conflux** runs from Pascal up on cards with more than 8 GB (GTX 1080 Ti, Tesla V100, RTX 20 and newer), not on the CMP 170HX; **Quantus**, **z0**, **NOID** and **QubitCoin** run from Pascal (GTX 10) up, Tesla V100 included, but not on the CMP 170HX; **Proxima**, **NEB** and **Parallax** run from Pascal (GTX 10) up. On **AMD** every coin runs except **BTX**; Conflux needs more than 8 GB there too; the RX 6500 XT / 6400 and integrated Radeon graphics are not supported. A card without a kernel for the chosen coin says so in one line and the other cards keep mining.*
+*Every coin runs on every listed generation, with these exceptions: **BTX** needs Volta (Tesla V100) or Turing (RTX 20 / CMP 40HX-70HX) and newer, not Pascal or the CMP 170HX; **Conflux** runs from Pascal up on cards with more than 8 GB (GTX 1080 Ti, Tesla V100, RTX 20 and newer), not on the CMP 170HX; **Quantus**, **z0**, **NOID** and **QubitCoin** run from Pascal (GTX 10) up, Tesla V100 included, but not on the CMP 170HX; **Proxima**, **NEB**, **Parallax** and **Tenrai** run from Pascal (GTX 10) up; Tenrai needs about 2.3 GB of free video memory. On **AMD** every coin runs except **BTX**; Conflux needs more than 8 GB there too; the RX 6500 XT / 6400 and integrated Radeon graphics are not supported. A card without a kernel for the chosen coin says so in one line and the other cards keep mining.*
 
 ---
 
